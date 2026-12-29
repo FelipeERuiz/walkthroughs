@@ -7,6 +7,8 @@ La contraseña del siguiente nivel en un fichero oculto dentro del directorio `i
 ls -a
 ```
 El parametro `a` podemos ver los ficheros ocultos que empiezan con un `.`
-Nos aparece
+Nos aparece:
+
 `...Hidding-for-you`
+
 Al hacer cat a este fichero tenemos la password al siguiente nivel.

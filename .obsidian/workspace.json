@@ -1,0 +1,220 @@
+{
+  "main": {
+    "id": "57251c7f3b1bd091",
+    "type": "split",
+    "children": [
+      {
+        "id": "9301650c4e9a1bf0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "53ec98171e9ce32d",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nueva pestaña"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5a068304ce2a2eac",
+    "type": "split",
+    "children": [
+      {
+        "id": "acedaaffbee5dbb9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f0a6b4f35e72971e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "a138cc18f56d7419",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "00abf0c0f20db041",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2508bc3948e129e4",
+    "type": "split",
+    "children": [
+      {
+        "id": "45df41338e2d9387",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d0f592fdec39a3d6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "overthewire/bandit/bandit04.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de bandit04"
+            }
+          },
+          {
+            "id": "08fef6cf1390021e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "overthewire/bandit/bandit04.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de bandit04"
+            }
+          },
+          {
+            "id": "f2b9fd5179547107",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "a0a5c646f078a652",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "c53c893df653ef1b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "overthewire/bandit/bandit04.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de bandit04"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "f0a6b4f35e72971e",
+  "lastOpenFiles": [
+    "Labex/ansible/README.md",
+    "README.md",
+    "README",
+    "Labex/comptia-nework-plus/README.md.md",
+    "Labex/ansible/Red Hat Enterprise Linux Automation with Ansible (RH294) Certification Labs/02 - Write and Run Ansible Playbooks/README.md.md",
+    "Labex/ansible/Red Hat Enterprise Linux Automation with Ansible (RH294) Certification Labs/01 - Installing and Configuring Ansible/README.md.md",
+    "Labex/ansible/Red Hat Enterprise Linux Automation with Ansible (RH294) Certification Labs/02 - Write and Run Ansible Playbooks",
+    "Labex/ansible/Red Hat Enterprise Linux Automation with Ansible (RH294) Certification Labs/01 - Installing and Configuring Ansible",
+    "Labex/ansible/Red Hat Enterprise Linux Automation with Ansible (RH294) Certification Labs",
+    "Labex/ansible/README.md.md",
+    "Labex/ansible",
+    "git-token",
+    "LabEx - Comptia Network+ labs/Lab 003 - Using netstat command.md",
+    "LabEx - Comptia Network+ labs/Lab 002 - Adding ip address, default route, dynamic address with dhclient and  examing traceroute command.md",
+    "LabEx - Comptia Network+ labs/Lab 001 - ip a command output.md",
+    "LabEx - Comptia Network+ labs",
+    "hackmyvm/hunter.ova",
+    "hackmyvm",
+    "R.md",
+    "Labex/comptia-nework-plus",
+    "tryhackme/AoC2025/day05/Day 5 - IDOR Vulnerability.md",
+    "tryhackme/AoC2025/day05/images/modify-auth-user-key.png",
+    "tryhackme/AoC2025/day05/images/id-user.png",
+    "tryhackme/AoC2025/day05/images/http-response.png",
+    "tryhackme/AoC2025/day05/images/dashboard-usuario-test.png",
+    "tryhackme/AoC2025/day05/images 1/http-response.md",
+    "tryhackme/AoC2025/day05/images 1/http-response-png.md",
+    "tryhackme/AoC2025/day05/images/Captura desde 2025-12-15 15-32-13.png",
+    "overthewire/bandit/bandit04.md",
+    "overthewire/bandit/bandit03.md",
+    "overthewire/bandit/bandit02.md",
+    "overthewire/bandit/bandit01.md",
+    "overthewire/bandit/bandit00.md"
+  ]
+}
